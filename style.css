@@ -1,0 +1,346 @@
+/* ==================== RESET GLOBAL & BASE STYLES ==================== */
+* {
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Quicksand', sans-serif; /* Mengubah teks utama menjadi aesthetic dan bulat */
+    background-color: #fdfdfb;
+    color: #333333;
+    
+}
+
+.wrapper {
+    width: 1100px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* ==================== NAVIGASI MENU (NAVBAR) ==================== */
+nav {
+    width: 100%;
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    background: #ffffff;
+    z-index: 999;
+    border-bottom: 2px solid #364f6b;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.logo a {
+    font-size: 32px;
+    font-weight: 800;
+    color: #fc5185; 
+    font-family: 'Playfair Display', serif; /* Font Logo Elegant */
+    letter-spacing: -0.5px;
+    transition: 0.3s;
+}
+
+.logo a:hover {
+    color: #ffcc00;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li a {
+    color: #364f6b;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fc5185;
+}
+
+/* ==================== HERO BANNER (HOME) ==================== */
+.hero-banner {
+    width: 100%;
+    min-height: 580px;
+    background: linear-gradient(rgba(45, 62, 82, 0.8), rgba(45, 62, 82, 0.8)), 
+                url('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1920') no-repeat center center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 80px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-tagline {
+    color: #ffcc00; 
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    background: rgba(255, 204, 0, 0.15);
+    display: inline-block;
+    padding: 6px 20px;
+    border-radius: 30px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif; /* Judul Banner Mewah */
+    color: #ffffff;
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3); /* Efek Bayangan Teks */
+}
+
+.hero-content h1 em {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: #fff4cc;
+}
+
+.hero-desc {
+    color: #f0f0f0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.btn-main-hero {
+    background: #fc5185;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 16px 45px;
+    border-radius: 30px;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(252, 81, 133, 0.4);
+    transition: all 0.3s ease;
+}
+
+.btn-main-hero:hover {
+    background: #ffcc00;
+    color: #364f6b;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 204, 0, 0.4);
+}
+
+/* ==================== DESKRIPSI LABEL KUNING GLOBAL ==================== */
+.deskripsi {
+    font-size: 14px;
+    font-weight: 700;
+    color: #e6b800; 
+    background-color: #fff4cc; 
+    display: inline-block;
+    padding: 5px 16px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ==================== SECTION KATALOG PRODUK ==================== */
+.section-katalog {
+    padding: 40px 0;
+    margin-bottom: 100px;
+}
+
+.katalog-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.katalog-title h2 {
+    font-family: 'Playfair Display', serif; /* Font Judul Katalog */
+    font-weight: 700;
+    font-size: 42px;
+    color: #364f6b;
+    margin-bottom: 12px;
+}
+
+.katalog-title .sub-title {
+    color: #777777;
+    font-size: 16px;
+}
+
+.katalog-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 30px;
+}
+
+.card-bunga {
+    background: #ffffff;
+    border: 1px solid #f0f4f7;
+    border-radius: 16px;
+    width: 33.33%;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.015);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-bunga:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.07);
+}
+
+.card-bunga img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 25px;
+    text-align: center;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-info h4 {
+    font-family: 'Playfair Display', serif; /* Nama Produk Anggun */
+    font-size: 19px;
+    color: #364f6b;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.card-info .harga {
+    color: #fc5185;
+    font-weight: 700;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.tbl-beli {
+    display: block;
+    background: #364f6b;
+    color: #ffffff;
+    padding: 12px;
+    border-radius: 25px; /* Tombol melengkung aesthetic */
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.tbl-beli:hover {
+    background: #fc5185;
+    color: #ffffff;
+}
+
+/* ==================== SECTION ABOUT US ==================== */
+.section-about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    padding: 40px 0;
+    margin-bottom: 100px;
+}
+
+.kolom-about-teks {
+    width: 55%;
+}
+
+.kolom-about-teks h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 42px;
+    color: #364f6b;
+    line-height: 1.25;
+    margin-bottom: 25px;
+}
+
+.kolom-about-teks p {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.kolom-about-gambar {
+    width: 45%;
+    text-align: right;
+}
+
+.kolom-about-gambar img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 20px;
+}
+
+/* ==================== FOOTER & DETAIL KONTAK ==================== */
+#contact {
+    background: #364f6b;
+    padding: 70px 0px;
+}
+
+.footer {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.footer-section {
+    width: 23%;
+}
+
+.footer-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #ffcc00; 
+}
+
+.footer-section p {
+    font-size: 14px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+    color: #e4e4e4;
+}
+
+/* ==================== COPYRIGHT SECTION ==================== */
+#copyright {
+    text-align: center;
+    width: 100%;
+    padding: 30px 0px;
+    background: #2b3e54;
+    color: #ffffff;
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+}
